@@ -1,0 +1,34 @@
+{
+  "agent": {
+    "model": "anthropic/claude-sonnet-4-6"
+  },
+  "channels": {
+    "whatsapp": {
+      "enabled": true,
+      "dmPolicy": "allowlist",
+      "allowFrom": ["+5511999999999"],
+      "sendReadReceipts": true,
+      "ackReaction": "eyes",
+      "mediaMaxMb": 10
+    }
+  },
+  "heartbeat": {
+    "enabled": true,
+    "intervalMinutes": 30
+  },
+  "skills": {
+    "entries": {
+      "dota-monitor": {
+        "enabled": true,
+        "env": {
+          "DOTA_PLAYER_IDS": "123456789",
+          "OPENDOTA_API_KEY": ""
+        },
+        "config": {
+          "pollIntervalMinutes": 15,
+          "whatsappNotifyNumber": "+5511999999999"
+        }
+      }
+    }
+  }
+}

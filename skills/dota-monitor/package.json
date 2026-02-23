@@ -1,0 +1,12 @@
+{
+  "name": "dota-monitor",
+  "version": "1.0.0",
+  "description": "OpenClaw skill to monitor Dota 2 matches via OpenDota API and send WhatsApp notifications",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check-matches.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
